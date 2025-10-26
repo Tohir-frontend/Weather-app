@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Weather</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="wrap">
+            <div class="main">
+                <div class="logo">
+                    <img src="image/logo (1).svg" alt="logo" />
+                </div>
+
+                <div class="info">
+                    <p class="text">
+                        <span id="gradus">16</span> <span>°</span>
+                    </p>
+                    <div class="address">
+                        <p class="city">London</p>
+                        <p class="time">06:09 - Monday, 9 Sep ‘23</p>
+                    </div>
+                    <div class="icon">
+                        <img src="image/Cloudy.svg" alt="icon" id="icon" />
+                    </div>
+                </div>
+            </div>
+            <div class="details">
+                <div class="s">
+                    <input type="text" id="search" placeholder="search..." />
+                    <button class="btn">🔍</button>
+                </div>
+                <div class="weather-details">
+                    <p>Condition: <span id="condition">--</span></p>
+                    <p>Max Temp: <span id="temp_max">--</span>°</p>
+                    <p>Min Temp: <span id="temp_min">--</span>°</p>
+                    <p>Humidity: <span id="humidity">--</span>%</p>
+                    <p>Cloudiness: <span id="cloud">--</span>%</p>
+                    <p>Wind: <span id="wind">--</span> km/h</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>
